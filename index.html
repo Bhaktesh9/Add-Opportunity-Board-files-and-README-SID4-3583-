@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Opportunity Board 3583</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+            <div class="header-row">
+                <h1>Opportunity Board 3583 <span id="count" class="count" aria-live="polite">(0)</span></h1>
+                <button id="clearBtn" class="clear-btn" title="Clear saved opportunities">Clear data</button>
+            </div>
+    </header>
+
+    <nav class="filters" aria-label="Opportunity filters">
+        <form id="filterForm" role="radiogroup" aria-labelledby="filterLegend">
+            <fieldset>
+                <legend id="filterLegend" class="visually-hidden">Filter opportunities</legend>
+                <label>
+                    <input type="radio" name="category" value="all" checked /> All
+                </label>
+                <label>
+                    <input type="radio" name="category" value="Internship" /> Internships
+                </label>
+                <label>
+                    <input type="radio" name="category" value="Scholarship" /> Scholarships
+                </label>
+            </fieldset>
+        </form>
+    </nav>
+
+    <main>
+        <section aria-labelledby="availableHeading" id="availableSection">
+            <h2 id="availableHeading">Available</h2>
+
+                    <div class="add-area">
+                        <label for="titleInput">Add opportunity</label>
+                        <div class="add-controls">
+                            <input id="titleInput" name="title" type="text" placeholder="Opportunity title" />
+                            <select id="categorySelect" aria-label="Category">
+                                <option value="Internship">Internship</option>
+                                <option value="Scholarship">Scholarship</option>
+                            </select>
+                            <button id="addBtn">Add</button>
+                        </div>
+                        <div id="addMessage" class="message" aria-live="polite"></div>
+                    </div>
+
+            <div id="availableList" class="list" aria-label="Available opportunities"></div>
+        </section>
+
+        <section aria-labelledby="savedHeading" id="savedSection">
+            <h2 id="savedHeading">Saved</h2>
+            <div id="savedList" class="list" aria-label="Saved opportunities"></div>
+        </section>
+    </main>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
